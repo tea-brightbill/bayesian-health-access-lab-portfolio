@@ -1,0 +1,12 @@
+# Scientific scope and limitations
+**SYNTHETIC_DEMO**
+
+- Artificial generator/parameters are intentional teaching choices, not learned from actual people or surveys. Cluster labels and weights illustrate bookkeeping; they do not simulate a fully complex dependent design or establish design variance.
+- U is model-conditional inference; W is a weighted pseudo-posterior with fractional sufficient statistics. Its central pseudo-credible intervals are not design-calibrated. No causal, clinical, population-validity or fairness conclusion.
+- The fixed target is equal fictional groups; it is not poststratification to a real census. PD, PR and conditional OR are distinct estimands. Prior sensitivity is limited to the declared artificial settings.
+- Hierarchy has fixed concentration 8, artificial eight groups, and one common-mean integration. No hyperprior sensitivity or MRP. Missingness fixture does not establish MAR/MNAR.
+- Bounded low-dimensional deterministic quadrature, not MCMC; no R-hat, ESS of chains, divergences, coverage study, SBC or broader calibration claim. One dataset and predictive histograms cannot establish calibration.
+- Grid convergence means registered numerical changes and edge mass satisfy prespecified thresholds; not a proof of exact posterior integration. Independent references cover selected fixtures and mixture means.
+- The initial cloud and Windows qualification passed 55 scripted checks and 48 within-environment byte comparisons per environment. A later private GitHub-hosted run verified fresh binary-wheel installation in two exact x64 profiles, three generations per platform, 330 verifier decisions, 96 within-platform hash checks and 528 selected numerical comparisons. All 11 prescribed exact payloads and the final grid choices matched; five of 16 payloads differed between hosted operating systems. This is bounded evidence for the registered synthetic example, not general cross-platform equivalence. No public CI run or exact future dependency availability is asserted.
+- SVG rendering was reviewed in cloud; Windows static numeric/markup binding passed. Browser runtime is not independently certified. The offline report is not an empirical dashboard or a Power BI deployment.
+- This standalone portfolio excludes all preexisting private research assets. The MIT license covers the newly authored demonstration and independently generated examples only; independently obtained dependencies retain their own terms.

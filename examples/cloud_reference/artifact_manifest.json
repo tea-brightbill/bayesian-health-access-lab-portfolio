@@ -1,0 +1,83 @@
+{
+  "track": "SYNTHETIC_DEMO",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "files": [
+    {
+      "path": "PD.svg",
+      "bytes": 2043,
+      "sha256": "32db3bf6e8a1ffc36dba96c53aa4ece0d09c38c425a3f374c286c485bf7ad54e"
+    },
+    {
+      "path": "PR.svg",
+      "bytes": 2035,
+      "sha256": "cffcd6f9ff28071f31c0e140bbd6f3877867646c6060d76182e992f4de62a83e"
+    },
+    {
+      "path": "conditional_OR.svg",
+      "bytes": 2028,
+      "sha256": "4c2dce8dfb48427dbc548cff713f81a01eef51b16c01fb39999607ee5e7cbf84"
+    },
+    {
+      "path": "dashboard.html",
+      "bytes": 27611,
+      "sha256": "ada8dc57813f1f16cbb7c790d5c5ede3f079e18d041bab28af4daa9a2c6e5584"
+    },
+    {
+      "path": "hierarchical_summary.csv",
+      "bytes": 1122,
+      "sha256": "5a6f6e8de9026ac02c356667a6b49ee222e747da802f2421c1269ae1035ab32a"
+    },
+    {
+      "path": "hierarchy.svg",
+      "bytes": 3477,
+      "sha256": "b229cad195e4ead37c15fa5402ea58a2acd9e536cf7111b64ba3d42741fd614f"
+    },
+    {
+      "path": "missingness_fixture.json",
+      "bytes": 185,
+      "sha256": "139d0c268d67f78ecaefde97a46ef1bc7211cd2eacd044e2c47d58f4b2a40b46"
+    },
+    {
+      "path": "numerical_diagnostics.json",
+      "bytes": 19874,
+      "sha256": "7f89a010561f01509dea36e9953046dde8d0a07a0fe7d1386a0479ab29bd357d"
+    },
+    {
+      "path": "posterior_summary.csv",
+      "bytes": 4321,
+      "sha256": "622966eb1f3e942e780cabd01d7b3b93f04761b4d864e3037c1a3c0c9940777e"
+    },
+    {
+      "path": "predictive.csv",
+      "bytes": 18279,
+      "sha256": "1796f29c3f7fc34ac86d67a0c985df5a409ef9f73a71b7bd4d537b78db7010f4"
+    },
+    {
+      "path": "predictive.svg",
+      "bytes": 8180,
+      "sha256": "84c51e1a435967d96dd2d0b0454c0533292ef951dbaa30ffe67d1b20ead2b019"
+    },
+    {
+      "path": "probabilities.svg",
+      "bytes": 1910,
+      "sha256": "120556b10ccbe33a976a8edaceae75e68f2bbf8b429dedf1d90ac19dbe82cffd"
+    },
+    {
+      "path": "sufficient_statistics.csv",
+      "bytes": 677,
+      "sha256": "21cc53941e7e1a080544926b73b58a8aed4ed3316d8efe0d5364d9dfbac6cf04"
+    },
+    {
+      "path": "synthetic_groups.csv",
+      "bytes": 201,
+      "sha256": "32ddede988416a1e5dc2303f14b8b61076b7d2d5ea16012e6e6eebf41017da8e"
+    },
+    {
+      "path": "synthetic_rows.csv",
+      "bytes": 8466,
+      "sha256": "9ffef50ecc84a610af666f58c84ec7cc0cff1587dbb98b169789eea9f47b06ee"
+    }
+  ]
+}

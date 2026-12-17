@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+demo_output/
+synthetic_run_*/
+synthetic_qa_*.json
+independent_qa.json
+.DS_Store

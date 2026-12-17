@@ -1,0 +1,643 @@
+{
+  "track": "SYNTHETIC_DEMO",
+  "logistic": {
+    "U": [
+      {
+        "extent": 6,
+        "nodes": 41,
+        "edge_mass": 0,
+        "comparison": []
+      },
+      {
+        "extent": 6,
+        "nodes": 81,
+        "edge_mass": 0,
+        "comparison": [
+          {
+            "metric": "intercept",
+            "mean_delta": 2.1925364335206865e-06,
+            "max_quantile_delta": 0.10140437832210045,
+            "mean_tolerance": 0.04,
+            "quantile_tolerance": 0.04,
+            "passed": false
+          },
+          {
+            "metric": "exposure_log_or",
+            "mean_delta": 1.7146869793704944e-05,
+            "max_quantile_delta": 0.09326796140252823,
+            "mean_tolerance": 0.04,
+            "quantile_tolerance": 0.04,
+            "passed": false
+          },
+          {
+            "metric": "group_log_or",
+            "mean_delta": 2.904349528903838e-05,
+            "max_quantile_delta": 0.09084821906485763,
+            "mean_tolerance": 0.04,
+            "quantile_tolerance": 0.04,
+            "passed": false
+          },
+          {
+            "metric": "probability_x0",
+            "mean_delta": 3.053809386588391e-06,
+            "max_quantile_delta": 0.015088763251765336,
+            "mean_tolerance": 0.005,
+            "quantile_tolerance": 0.04,
+            "passed": true
+          },
+          {
+            "metric": "probability_x1",
+            "mean_delta": 4.639370698722445e-08,
+            "max_quantile_delta": 0.016891972035193215,
+            "mean_tolerance": 0.005,
+            "quantile_tolerance": 0.04,
+            "passed": true
+          },
+          {
+            "metric": "PD",
+            "mean_delta": 3.007415679490144e-06,
+            "max_quantile_delta": 0.028924419729804647,
+            "mean_tolerance": 0.005,
+            "quantile_tolerance": 0.04,
+            "passed": true
+          },
+          {
+            "metric": "PR",
+            "mean_delta": 1.8401411532753542e-05,
+            "max_quantile_delta": 0.0971899555820408,
+            "mean_tolerance": 0.04,
+            "quantile_tolerance": 0.04,
+            "passed": false
+          }
+        ]
+      },
+      {
+        "extent": 6,
+        "nodes": 161,
+        "edge_mass": 0,
+        "comparison": [
+          {
+            "metric": "intercept",
+            "mean_delta": 4.440892098500626e-16,
+            "max_quantile_delta": 0.03245048023821523,
+            "mean_tolerance": 0.04,
+            "quantile_tolerance": 0.04,
+            "passed": true
+          },
+          {
+            "metric": "exposure_log_or",
+            "mean_delta": 1.1102230246251565e-16,
+            "max_quantile_delta": 0.023623426666609992,
+            "mean_tolerance": 0.04,
+            "quantile_tolerance": 0.04,
+            "passed": true
+          },
+          {
+            "metric": "group_log_or",
+            "mean_delta": 6.106226635438361e-16,
+            "max_quantile_delta": 0.026766191500687014,
+            "mean_tolerance": 0.04,
+            "quantile_tolerance": 0.04,
+            "passed": true
+          },
+          {
+            "metric": "probability_x0",
+            "mean_delta": 3.3306690738754696e-16,
+            "max_quantile_delta": 0.001236456289087584,
+            "mean_tolerance": 0.005,
+            "quantile_tolerance": 0.04,
+            "passed": true
+          },
+          {
+            "metric": "probability_x1",
+            "mean_delta": 6.661338147750939e-16,
+            "max_quantile_delta": 0.007779930463987783,
+            "mean_tolerance": 0.005,
+            "quantile_tolerance": 0.04,
+            "passed": true
+          },
+          {
+            "metric": "PD",
+            "mean_delta": 2.7755575615628914e-17,
+            "max_quantile_delta": 0.013820315396892838,
+            "mean_tolerance": 0.005,
+            "quantile_tolerance": 0.04,
+            "passed": true
+          },
+          {
+            "metric": "PR",
+            "mean_delta": 2.4424906541753444e-15,
+            "max_quantile_delta": 0.03848927689542703,
+            "mean_tolerance": 0.04,
+            "quantile_tolerance": 0.04,
+            "passed": true
+          }
+        ]
+      }
+    ],
+    "W": [
+      {
+        "extent": 6,
+        "nodes": 41,
+        "edge_mass": 1.2545520178264269e-14,
+        "comparison": []
+      },
+      {
+        "extent": 6,
+        "nodes": 81,
+        "edge_mass": 4.218847493575595e-15,
+        "comparison": [
+          {
+            "metric": "intercept",
+            "mean_delta": 4.0976698125083644e-05,
+            "max_quantile_delta": 0.09939426414267971,
+            "mean_tolerance": 0.04,
+            "quantile_tolerance": 0.04,
+            "passed": false
+          },
+          {
+            "metric": "exposure_log_or",
+            "mean_delta": 1.288031371304843e-05,
+            "max_quantile_delta": 0.04205306800027908,
+            "mean_tolerance": 0.04,
+            "quantile_tolerance": 0.04,
+            "passed": false
+          },
+          {
+            "metric": "group_log_or",
+            "mean_delta": 3.255368308352491e-05,
+            "max_quantile_delta": 0.07512164100833241,
+            "mean_tolerance": 0.04,
+            "quantile_tolerance": 0.04,
+            "passed": false
+          },
+          {
+            "metric": "probability_x0",
+            "mean_delta": 6.039014755709893e-06,
+            "max_quantile_delta": 0.016740112434307508,
+            "mean_tolerance": 0.005,
+            "quantile_tolerance": 0.04,
+            "passed": true
+          },
+          {
+            "metric": "probability_x1",
+            "mean_delta": 1.0328262898540164e-05,
+            "max_quantile_delta": 0.018506335733954826,
+            "mean_tolerance": 0.005,
+            "quantile_tolerance": 0.04,
+            "passed": true
+          },
+          {
+            "metric": "PD",
+            "mean_delta": 4.289248142802515e-06,
+            "max_quantile_delta": 0.032184714341605344,
+            "mean_tolerance": 0.005,
+            "quantile_tolerance": 0.04,
+            "passed": true
+          },
+          {
+            "metric": "PR",
+            "mean_delta": 9.65234777194901e-06,
+            "max_quantile_delta": 0.09178199352779104,
+            "mean_tolerance": 0.04,
+            "quantile_tolerance": 0.04,
+            "passed": false
+          }
+        ]
+      },
+      {
+        "extent": 6,
+        "nodes": 161,
+        "edge_mass": 1.4210854715202004e-14,
+        "comparison": [
+          {
+            "metric": "intercept",
+            "mean_delta": 4.440892098500626e-16,
+            "max_quantile_delta": 0.028034024147158332,
+            "mean_tolerance": 0.04,
+            "quantile_tolerance": 0.04,
+            "passed": true
+          },
+          {
+            "metric": "exposure_log_or",
+            "mean_delta": 0.0,
+            "max_quantile_delta": 0.02694011079152337,
+            "mean_tolerance": 0.04,
+            "quantile_tolerance": 0.04,
+            "passed": true
+          },
+          {
+            "metric": "group_log_or",
+            "mean_delta": 7.771561172376096e-16,
+            "max_quantile_delta": 0.018731035524223144,
+            "mean_tolerance": 0.04,
+            "quantile_tolerance": 0.04,
+            "passed": true
+          },
+          {
+            "metric": "probability_x0",
+            "mean_delta": 4.440892098500626e-16,
+            "max_quantile_delta": 0.00257785080804801,
+            "mean_tolerance": 0.005,
+            "quantile_tolerance": 0.04,
+            "passed": true
+          },
+          {
+            "metric": "probability_x1",
+            "mean_delta": 4.996003610813204e-16,
+            "max_quantile_delta": 0.007599949434758224,
+            "mean_tolerance": 0.005,
+            "quantile_tolerance": 0.04,
+            "passed": true
+          },
+          {
+            "metric": "PD",
+            "mean_delta": 0.0,
+            "max_quantile_delta": 0.014859125329149875,
+            "mean_tolerance": 0.005,
+            "quantile_tolerance": 0.04,
+            "passed": true
+          },
+          {
+            "metric": "PR",
+            "mean_delta": 1.3322676295501878e-15,
+            "max_quantile_delta": 0.042152017089316596,
+            "mean_tolerance": 0.04,
+            "quantile_tolerance": 0.04,
+            "passed": false
+          }
+        ]
+      },
+      {
+        "extent": 6,
+        "nodes": 241,
+        "edge_mass": 1.6545172593071094e-64,
+        "comparison": [
+          {
+            "metric": "intercept",
+            "mean_delta": 3.3306690738754696e-16,
+            "max_quantile_delta": 0.006103753284948832,
+            "mean_tolerance": 0.04,
+            "quantile_tolerance": 0.04,
+            "passed": true
+          },
+          {
+            "metric": "exposure_log_or",
+            "mean_delta": 2.220446049250313e-16,
+            "max_quantile_delta": 0.004390846093522499,
+            "mean_tolerance": 0.04,
+            "quantile_tolerance": 0.04,
+            "passed": true
+          },
+          {
+            "metric": "group_log_or",
+            "mean_delta": 4.440892098500626e-16,
+            "max_quantile_delta": 0.0032579421940889253,
+            "mean_tolerance": 0.04,
+            "quantile_tolerance": 0.04,
+            "passed": true
+          },
+          {
+            "metric": "probability_x0",
+            "mean_delta": 6.106226635438361e-16,
+            "max_quantile_delta": 0.0026155068813251137,
+            "mean_tolerance": 0.005,
+            "quantile_tolerance": 0.04,
+            "passed": true
+          },
+          {
+            "metric": "probability_x1",
+            "mean_delta": 4.996003610813204e-16,
+            "max_quantile_delta": 0.002830549049961051,
+            "mean_tolerance": 0.005,
+            "quantile_tolerance": 0.04,
+            "passed": true
+          },
+          {
+            "metric": "PD",
+            "mean_delta": 1.1102230246251565e-16,
+            "max_quantile_delta": 0.005009611165295844,
+            "mean_tolerance": 0.005,
+            "quantile_tolerance": 0.04,
+            "passed": true
+          },
+          {
+            "metric": "PR",
+            "mean_delta": 1.5543122344752192e-15,
+            "max_quantile_delta": 0.014015981646338993,
+            "mean_tolerance": 0.04,
+            "quantile_tolerance": 0.04,
+            "passed": true
+          }
+        ],
+        "independent_PR_CDF": [
+          {
+            "probability": 0.025,
+            "reported": 1.0642214912183035,
+            "independent": 1.0642214912183035,
+            "abs_error": 0.0,
+            "cdf_at_support_below": 0.024999132983861864,
+            "cdf_at_support_above": 0.02502332720711752
+          },
+          {
+            "probability": 0.5,
+            "reported": 1.4688239404833308,
+            "independent": 1.4688239404833308,
+            "abs_error": 0.0,
+            "cdf_at_support_below": 0.4999590924565644,
+            "cdf_at_support_above": 0.5000728360678788
+          },
+          {
+            "probability": 0.975,
+            "reported": 2.0633404040309156,
+            "independent": 2.0633404040309156,
+            "abs_error": 0.0,
+            "cdf_at_support_below": 0.9749699918346012,
+            "cdf_at_support_above": 0.9750090915938904
+          }
+        ],
+        "max_quantile_bin_points": 24351
+      }
+    ],
+    "U_tight": [
+      {
+        "extent": 6,
+        "nodes": 41,
+        "edge_mass": 1.6653345369377348e-15,
+        "comparison": []
+      },
+      {
+        "extent": 6,
+        "nodes": 81,
+        "edge_mass": 3.3306690738754696e-16,
+        "comparison": [
+          {
+            "metric": "intercept",
+            "mean_delta": 8.400071117331542e-05,
+            "max_quantile_delta": 0.1054120970633505,
+            "mean_tolerance": 0.04,
+            "quantile_tolerance": 0.04,
+            "passed": false
+          },
+          {
+            "metric": "exposure_log_or",
+            "mean_delta": 6.774121854546955e-05,
+            "max_quantile_delta": 0.07544333131681502,
+            "mean_tolerance": 0.04,
+            "quantile_tolerance": 0.04,
+            "passed": false
+          },
+          {
+            "metric": "group_log_or",
+            "mean_delta": 3.038699392865496e-05,
+            "max_quantile_delta": 0.09852735396887487,
+            "mean_tolerance": 0.04,
+            "quantile_tolerance": 0.04,
+            "passed": false
+          },
+          {
+            "metric": "probability_x0",
+            "mean_delta": 1.3816024674373484e-05,
+            "max_quantile_delta": 0.012090545866299485,
+            "mean_tolerance": 0.005,
+            "quantile_tolerance": 0.04,
+            "passed": true
+          },
+          {
+            "metric": "probability_x1",
+            "mean_delta": 3.556099288892778e-05,
+            "max_quantile_delta": 0.01850633573395455,
+            "mean_tolerance": 0.005,
+            "quantile_tolerance": 0.04,
+            "passed": true
+          },
+          {
+            "metric": "PD",
+            "mean_delta": 2.174496821458205e-05,
+            "max_quantile_delta": 0.028015204624081413,
+            "mean_tolerance": 0.005,
+            "quantile_tolerance": 0.04,
+            "passed": true
+          },
+          {
+            "metric": "PR",
+            "mean_delta": 2.9612082892205294e-05,
+            "max_quantile_delta": 0.11691521650650016,
+            "mean_tolerance": 0.04,
+            "quantile_tolerance": 0.04,
+            "passed": false
+          }
+        ]
+      },
+      {
+        "extent": 6,
+        "nodes": 161,
+        "edge_mass": 4.9960036108132044e-15,
+        "comparison": [
+          {
+            "metric": "intercept",
+            "mean_delta": 1.1102230246251565e-16,
+            "max_quantile_delta": 0.03428857540307173,
+            "mean_tolerance": 0.04,
+            "quantile_tolerance": 0.04,
+            "passed": true
+          },
+          {
+            "metric": "exposure_log_or",
+            "mean_delta": 8.881784197001252e-16,
+            "max_quantile_delta": 0.025793905337489,
+            "mean_tolerance": 0.04,
+            "quantile_tolerance": 0.04,
+            "passed": true
+          },
+          {
+            "metric": "group_log_or",
+            "mean_delta": 5.551115123125783e-17,
+            "max_quantile_delta": 0.023512710088716346,
+            "mean_tolerance": 0.04,
+            "quantile_tolerance": 0.04,
+            "passed": true
+          },
+          {
+            "metric": "probability_x0",
+            "mean_delta": 5.551115123125783e-16,
+            "max_quantile_delta": 0.0071495804879379565,
+            "mean_tolerance": 0.005,
+            "quantile_tolerance": 0.04,
+            "passed": true
+          },
+          {
+            "metric": "probability_x1",
+            "mean_delta": 2.220446049250313e-16,
+            "max_quantile_delta": 0.008221913069978659,
+            "mean_tolerance": 0.005,
+            "quantile_tolerance": 0.04,
+            "passed": true
+          },
+          {
+            "metric": "PD",
+            "mean_delta": 3.3306690738754696e-16,
+            "max_quantile_delta": 0.001745139600415585,
+            "mean_tolerance": 0.005,
+            "quantile_tolerance": 0.04,
+            "passed": true
+          },
+          {
+            "metric": "PR",
+            "mean_delta": 2.4424906541753444e-15,
+            "max_quantile_delta": 0.009850438911907178,
+            "mean_tolerance": 0.04,
+            "quantile_tolerance": 0.04,
+            "passed": true
+          }
+        ]
+      }
+    ],
+    "U_wide": [
+      {
+        "extent": 6,
+        "nodes": 41,
+        "edge_mass": 8.548717289613705e-15,
+        "comparison": []
+      },
+      {
+        "extent": 6,
+        "nodes": 81,
+        "edge_mass": 0,
+        "comparison": [
+          {
+            "metric": "intercept",
+            "mean_delta": 2.2594087336624824e-06,
+            "max_quantile_delta": 0.10016405971175252,
+            "mean_tolerance": 0.04,
+            "quantile_tolerance": 0.04,
+            "passed": false
+          },
+          {
+            "metric": "exposure_log_or",
+            "mean_delta": 1.80055610068397e-05,
+            "max_quantile_delta": 0.08972525073372423,
+            "mean_tolerance": 0.04,
+            "quantile_tolerance": 0.04,
+            "passed": false
+          },
+          {
+            "metric": "group_log_or",
+            "mean_delta": 2.78563687102773e-05,
+            "max_quantile_delta": 0.09164961474918476,
+            "mean_tolerance": 0.04,
+            "quantile_tolerance": 0.04,
+            "passed": false
+          },
+          {
+            "metric": "probability_x0",
+            "mean_delta": 2.057809222577589e-06,
+            "max_quantile_delta": 0.014387034907962226,
+            "mean_tolerance": 0.005,
+            "quantile_tolerance": 0.04,
+            "passed": true
+          },
+          {
+            "metric": "probability_x1",
+            "mean_delta": 1.5705750088801373e-06,
+            "max_quantile_delta": 0.015885401724805293,
+            "mean_tolerance": 0.005,
+            "quantile_tolerance": 0.04,
+            "passed": true
+          },
+          {
+            "metric": "PD",
+            "mean_delta": 3.628384231429971e-06,
+            "max_quantile_delta": 0.012451770576785925,
+            "mean_tolerance": 0.005,
+            "quantile_tolerance": 0.04,
+            "passed": true
+          },
+          {
+            "metric": "PR",
+            "mean_delta": 1.8852870543817346e-05,
+            "max_quantile_delta": 0.034692387317105444,
+            "mean_tolerance": 0.04,
+            "quantile_tolerance": 0.04,
+            "passed": true
+          }
+        ]
+      },
+      {
+        "extent": 6,
+        "nodes": 161,
+        "edge_mass": 0,
+        "comparison": [
+          {
+            "metric": "intercept",
+            "mean_delta": 5.551115123125783e-16,
+            "max_quantile_delta": 0.03183855198651206,
+            "mean_tolerance": 0.04,
+            "quantile_tolerance": 0.04,
+            "passed": true
+          },
+          {
+            "metric": "exposure_log_or",
+            "mean_delta": 5.551115123125783e-16,
+            "max_quantile_delta": 0.026356629786612545,
+            "mean_tolerance": 0.04,
+            "quantile_tolerance": 0.04,
+            "passed": true
+          },
+          {
+            "metric": "group_log_or",
+            "mean_delta": 7.216449660063518e-16,
+            "max_quantile_delta": 0.024310428674907257,
+            "mean_tolerance": 0.04,
+            "quantile_tolerance": 0.04,
+            "passed": true
+          },
+          {
+            "metric": "probability_x0",
+            "mean_delta": 5.551115123125783e-16,
+            "max_quantile_delta": 0.0035515952425196895,
+            "mean_tolerance": 0.005,
+            "quantile_tolerance": 0.04,
+            "passed": true
+          },
+          {
+            "metric": "probability_x1",
+            "mean_delta": 4.996003610813204e-16,
+            "max_quantile_delta": 0.008519163691593779,
+            "mean_tolerance": 0.005,
+            "quantile_tolerance": 0.04,
+            "passed": true
+          },
+          {
+            "metric": "PD",
+            "mean_delta": 5.551115123125783e-17,
+            "max_quantile_delta": 0.011742338353344525,
+            "mean_tolerance": 0.005,
+            "quantile_tolerance": 0.04,
+            "passed": true
+          },
+          {
+            "metric": "PR",
+            "mean_delta": 1.9984014443252818e-15,
+            "max_quantile_delta": 0.030658617450353587,
+            "mean_tolerance": 0.04,
+            "quantile_tolerance": 0.04,
+            "passed": true
+          }
+        ]
+      }
+    ]
+  },
+  "hierarchy": [
+    {
+      "nodes": 1001,
+      "max_delta": null,
+      "tolerance": 0.005
+    },
+    {
+      "nodes": 2001,
+      "max_delta": 1.439959262938828e-13,
+      "tolerance": 0.005
+    }
+  ]
+}

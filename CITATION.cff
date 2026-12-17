@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this synthetic demonstration, please cite it as software."
+title: "Bayesian Health Access Lab"
+type: software
+authors:
+  - given-names: Ted
+    family-names: Brightbill
+version: 1.0.0
+license: MIT
+abstract: "An independently fabricated Bayesian numerical inference demonstration with weighted pseudo-posterior inference, marginal standardization, hierarchical partial pooling and offline visualization."

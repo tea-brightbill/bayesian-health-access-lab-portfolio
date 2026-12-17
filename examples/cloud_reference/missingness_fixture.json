@@ -1,0 +1,8 @@
+{
+  "track": "SYNTHETIC_DEMO",
+  "fixture_rows": 240,
+  "missing_outcomes": 1,
+  "explicit_complete_case_denominator": 239,
+  "full_model_rejected": true,
+  "no_MAR_MNAR_claim": true
+}
